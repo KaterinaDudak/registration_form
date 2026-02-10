@@ -50,7 +50,14 @@ h2{
   border: 1px solid #ffddff;
   padding: 4px 7px;
   border-radius: 8px;
-  
+}
+input[type="text"], input[type="email"], input[type="password"]{
+  color: #2208ca;
+}
+.input:focus,
+.form__select:focus,
+.textarea:focus{
+  color: #2208ca;
 }
 .label, .input, .textarea{
   width: 45%;
@@ -72,6 +79,9 @@ h2{
     border-radius: 8px;
     font-size: 14px;
     padding: 3px; 
+}
+.textarea{
+  color: #2208ca;
 }
 .consent{
     display: flex;
